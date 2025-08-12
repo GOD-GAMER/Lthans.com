@@ -1,0 +1,21 @@
+# Robots.txt for LtHans FiveM Server Website
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://lthans.com/sitemap.xml
+
+# Crawl-delay for search engines
+Crawl-delay: 1
+
+# Disallow crawling of admin areas (if any)
+Disallow: /admin/
+Disallow: /.git/
+Disallow: /.vs/
+
+# Allow crawling of important pages
+Allow: /index.html
+Allow: /css/
+Allow: /js/
+Allow: /images/
